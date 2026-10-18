@@ -1,1 +1,4 @@
-## WBS update rule
+## 詳細ページ
+* [[master schedule]]
+* [[wbs]]
+* [[todo]]
